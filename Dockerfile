@@ -1,4 +1,4 @@
-FROM triliumnext/trilium:v0.107.0
+FROM triliumnext/trilium:v0.108.0
 
 RUN mkdir -p /usr/local/share/ca-certificates
 COPY ext/pki/tls/*.crt /usr/local/share/ca-certificates
